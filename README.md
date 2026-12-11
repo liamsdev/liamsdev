@@ -1,72 +1,80 @@
-<h1 align="center">Hi, I'm William Luvianus 👋</h1>
 <p align="center">
-  <b>Informatics Student @ Universitas Atma Jaya Yogyakarta · Aspiring Data Engineer</b><br/>
-  I turn raw data into clean pipelines, reliable warehouses, and insights people can act on.
+  <a href="https://liamsdev.github.io">
+    <img src="./assets/header.svg" width="100%" alt="William Luvianus · Aspiring Data Engineer · Machine Learning · Laravel" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Yogyakarta%2C%20Indonesia-0A66C2?style=flat-square" alt="Location"/>
-  <img src="https://img.shields.io/badge/Focus-Data%20Engineering%20%26%20BI-2EA44F?style=flat-square" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Open%20to-Internships-F59E0B?style=flat-square" alt="Open to internships"/>
+  <a href="https://liamsdev.github.io"><img src="https://img.shields.io/badge/Portfolio-liamsdev.github.io-2f4bd8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-William%20Luvianus-1a1a2e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=liamsdev&label=visitors&color=2f4bd8&style=for-the-badge" alt="Profile visitors" />
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### 🧭 About Me
+### `>>> whoami`
 
-- 🎓 Studying **Informatics** at Universitas Atma Jaya Yogyakarta (UAJY)
-- 🛠️ Focused on **Data Engineering**: ETL / ELT pipelines, data warehousing, and **Business Intelligence** dashboards
-- 🤖 Built and deployed **machine learning models** (classification & regression: Perceptron, Random Forest, and more) as interactive **Streamlit** apps
-- 📊 Turned a student survey dataset into models that classify learning styles and predict GPA, from cleaning to deployment
-- 🌐 Also build full-stack web apps: shipped a **company profile & product catalogue site with an admin panel** using **Laravel + Tailwind CSS**
-- 🌱 Currently building a portfolio of end-to-end data projects
+```python
+class William:
+    name     = "William Luvianus"
+    studies  = "Informatics @ Universitas Atma Jaya Yogyakarta"
+    based_in = "Yogyakarta, Indonesia"
+    focus    = ["Data Engineering", "ETL Pipelines", "Data Warehousing", "BI Dashboards"]
+    also     = ["Machine Learning", "Laravel Web Apps"]
+    status   = "Open to internships 🚀"
 
-### 🧰 Tech Stack
+    def motto(self):
+        return "Raw data in, clear decisions out."
+```
 
-**Data & Machine Learning**
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+### `>>> highlights`
 
-**Visualization & Apps**
+| | What | Built with |
+|:-:|---|---|
+| 🌐 | **[Company website & catalogue](https://sariciptasukses.com)**: live client project with admin panel, deployed &amp; maintained by me | Laravel · Tailwind · MySQL |
+| 🎓 | **Student learning style &amp; GPA prediction**: survey data → classification &amp; regression → Streamlit app | scikit-learn · Pandas · Streamlit |
+| 🤖 | **6 ML lab apps**: Perceptron, Random Forest, XGBoost, regression &amp; K-Means, each deployed on Streamlit | Python · scikit-learn |
+| 🧭 | **[My portfolio](https://liamsdev.github.io)**: everything in one place | HTML · CSS · JS |
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-**Databases & Warehousing**
+### `>>> stack`
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+<table>
+  <tr>
+    <td align="right"><sub><b>DATA</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite&theme=light" alt="Python, PostgreSQL, MySQL, SQLite" height="40" /></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>ML</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=sklearn&theme=light" alt="scikit-learn" height="40" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/XGBoost-1a1a2e?style=flat-square" alt="XGBoost" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>WEB</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,php,tailwind,js,html,css,vite&theme=light" alt="Laravel, PHP, Tailwind, JavaScript, HTML, CSS, Vite" height="40" /></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>TOOLS</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Git, GitHub, VS Code" height="40" /></td>
+  </tr>
+</table>
 
-**Web Development**
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+### `>>> activity`
 
-**Tools**
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=liamsdev&background=F6F4EF&border=E3E0D8&stroke=E3E0D8&ring=2F4BD8&fire=2F4BD8&currStreakNum=1A1A2E&sideNums=1A1A2E&currStreakLabel=2F4BD8&sideLabels=5F6272&dates=A2A3AD&border_radius=18" width="100%" alt="GitHub streak" />
+</p>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### 📫 Get in Touch
-
-<a href="https://liamsdev.github.io"><img src="https://img.shields.io/badge/Portfolio-liamsdev.github.io-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-William%20Luvianus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
----
-
-<p align="center"><i>"Without data, you're just another person with an opinion." · W. Edwards Deming</i></p>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+</p>

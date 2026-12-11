@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="William Luvianus · Aspiring Data Engineer · ML · Web">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#d6d2c7"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#f6f4ef" stop-opacity="1"/>
+      <stop offset=".55" stop-color="#f6f4ef" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#f6f4ef" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f4bd8"/>
+      <stop offset="1" stop-color="#7d8ff0"/>
+    </linearGradient>
+    <clipPath id="type">
+      <rect x="72" y="140" height="30" width="0">
+        <animate attributeName="width" values="0;282;282;282;0" keyTimes="0;.3;.8;.92;1" dur="3s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .role { opacity: 0; }
+      .r1 { animation: show 9s infinite 0s; }
+      .r2 { animation: show 9s infinite 3s; }
+      .r3 { animation: show 9s infinite 6s; }
+      @keyframes show { 0%, 33.2% { opacity: 1; } 33.4%, 100% { opacity: 0; } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .ping { transform-origin: 56px 206px; animation: ping 2s ease-out infinite; }
+      @keyframes ping { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(2.8); opacity: 0; } }
+      .b { transform-box: fill-box; transform-origin: bottom; animation: grow 4.5s cubic-bezier(.2,.7,.2,1) infinite; }
+      .b2 { animation-delay: .12s; } .b3 { animation-delay: .24s; } .b4 { animation-delay: .36s; }
+      .b5 { animation-delay: .48s; } .b6 { animation-delay: .6s; } .b7 { animation-delay: .72s; }
+      @keyframes grow { 0% { transform: scaleY(0); } 25%, 85% { transform: scaleY(1); } 100% { transform: scaleY(0); } }
+      .spark { stroke-dasharray: 320; stroke-dashoffset: 320; animation: draw 4.5s ease-in-out infinite; }
+      @keyframes draw { 0% { stroke-dashoffset: 320; } 40%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -320; } }
+      .node { animation: lit 5s infinite; }
+      .n2 { animation-delay: 1s; } .n3 { animation-delay: 2s; } .n4 { animation-delay: 3s; } .n5 { animation-delay: 4s; }
+      @keyframes lit { 0%, 18%, 100% { stroke: #e3e0d8; } 6% { stroke: #2f4bd8; } }
+      .float { animation: float 6s ease-in-out infinite; }
+      @keyframes float { 50% { transform: translateY(-5px); } }
+    </style>
+  </defs>
+
+  <!-- card -->
+  <rect x="1" y="1" width="998" height="338" rx="26" fill="#f6f4ef" stroke="#e3e0d8" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="338" rx="26" fill="url(#dots)"/>
+  <rect x="1" y="1" width="640" height="338" rx="26" fill="url(#fade)"/>
+
+  <!-- intro -->
+  <text x="48" y="66" class="mono" font-size="13" font-weight="700" fill="#2f4bd8" letter-spacing="1.4">$ python -c "import william"</text>
+  <text x="46" y="118" class="sans" font-size="46" font-weight="800" fill="#1a1a2e" letter-spacing="-1.2">William Luvianus</text>
+
+  <!-- rotating role, typed -->
+  <text x="48" y="162" class="mono" font-size="19" font-weight="700" fill="#2f4bd8">&#9656;</text>
+  <g clip-path="url(#type)">
+    <text x="72" y="162" class="mono role r1" font-size="19" fill="#1a1a2e">Aspiring Data Engineer</text>
+    <text x="72" y="162" class="mono role r2" font-size="19" fill="#1a1a2e">Machine Learning Builder</text>
+    <text x="72" y="162" class="mono role r3" font-size="19" fill="#1a1a2e">Laravel Web Developer</text>
+  </g>
+  <rect class="cursor" x="72" y="146" width="10" height="20" rx="1.5" fill="#2f4bd8">
+    <animate attributeName="x" values="72;356;356;356;72" keyTimes="0;.3;.8;.92;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- status -->
+  <circle class="ping" cx="56" cy="206" r="5" fill="#16a34a"/>
+  <circle cx="56" cy="206" r="5" fill="#16a34a"/>
+  <text x="70" y="211" class="sans" font-size="14" fill="#5f6272">Open to internships  ·  Informatics @ UAJY  ·  Yogyakarta, ID</text>
+
+  <!-- mini dashboard -->
+  <g class="float">
+    <rect x="660" y="34" width="300" height="168" rx="18" fill="#ffffff" stroke="#e3e0d8" stroke-width="1.5"/>
+    <text x="682" y="64" class="mono" font-size="11.5" fill="#5f6272">dashboard.preview()</text>
+    <circle cx="930" cy="60" r="4" fill="#2f4bd8"/>
+    <text x="682" y="92" class="sans" font-size="22" font-weight="800" fill="#1a1a2e">Data &#8594; Insight</text>
+    <g>
+      <rect class="b"    x="684" y="146" width="22" height="38" rx="4" fill="url(#bar)" opacity=".55"/>
+      <rect class="b b2" x="722" y="128" width="22" height="56" rx="4" fill="url(#bar)" opacity=".6"/>
+      <rect class="b b3" x="760" y="138" width="22" height="46" rx="4" fill="url(#bar)" opacity=".65"/>
+      <rect class="b b4" x="798" y="116" width="22" height="68" rx="4" fill="url(#bar)" opacity=".75"/>
+      <rect class="b b5" x="836" y="124" width="22" height="60" rx="4" fill="url(#bar)" opacity=".8"/>
+      <rect class="b b6" x="874" y="104" width="22" height="80" rx="4" fill="url(#bar)" opacity=".9"/>
+      <rect class="b b7" x="912" y="96"  width="22" height="88" rx="4" fill="url(#bar)"/>
+    </g>
+    <polyline class="spark" points="695,140 733,122 771,132 809,110 847,118 885,98 923,90" fill="none" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- pipeline -->
+  <line x1="110" y1="283" x2="890" y2="283" stroke="#d6d2c7" stroke-width="2" stroke-dasharray="5 7"/>
+  <g fill="#2f4bd8">
+    <circle r="5"><animateMotion dur="5s" repeatCount="indefinite" path="M110,283 H890"/></circle>
+    <circle r="5" opacity=".7"><animateMotion dur="5s" begin="-3.34s" repeatCount="indefinite" path="M110,283 H890"/></circle>
+    <circle r="5" opacity=".45"><animateMotion dur="5s" begin="-1.67s" repeatCount="indefinite" path="M110,283 H890"/></circle>
+  </g>
+  <g class="mono" font-size="13" font-weight="700" text-anchor="middle">
+    <rect class="node"    x="48"  y="262" width="124" height="42" rx="12" fill="#ffffff" stroke="#e3e0d8" stroke-width="2"/>
+    <text x="110" y="288" fill="#1a1a2e">source</text>
+    <rect class="node n2" x="243" y="262" width="124" height="42" rx="12" fill="#ffffff" stroke="#e3e0d8" stroke-width="2"/>
+    <text x="305" y="288" fill="#1a1a2e">extract</text>
+    <rect class="node n3" x="438" y="262" width="124" height="42" rx="12" fill="#ffffff" stroke="#e3e0d8" stroke-width="2"/>
+    <text x="500" y="288" fill="#1a1a2e">transform</text>
+    <rect class="node n4" x="633" y="262" width="124" height="42" rx="12" fill="#ffffff" stroke="#e3e0d8" stroke-width="2"/>
+    <text x="695" y="288" fill="#1a1a2e">load</text>
+    <rect class="node n5" x="828" y="262" width="124" height="42" rx="12" fill="#1a1a2e" stroke="#e3e0d8" stroke-width="2"/>
+    <text x="890" y="288" fill="#f6f4ef">insight &#10022;</text>
+  </g>
+  <text x="48" y="248" class="mono" font-size="11" fill="#a2a3ad" letter-spacing="1.2">PIPELINE: RAW DATA  &#8594;  DECISIONS</text>
+</svg>

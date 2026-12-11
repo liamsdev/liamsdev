@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0" stop-color="#2f4bd8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#2f4bd8" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#2f4bd8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="12" x2="960" y2="12" stroke="url(#l)" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <g fill="#2f4bd8">
+    <circle r="4"><animateMotion dur="6s" repeatCount="indefinite" path="M60,12 H940" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+    <circle r="2.5" opacity=".5"><animateMotion dur="6s" begin="-5.82s" repeatCount="indefinite" path="M60,12 H940" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+  </g>
+</svg>
