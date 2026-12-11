@@ -19,7 +19,7 @@
 - 🤖 Built and deployed **machine learning models** (classification & regression: Perceptron, Random Forest, and more) as interactive **Streamlit** apps
 - 📊 Turned a student survey dataset into models that classify learning styles and predict GPA, from cleaning to deployment
 - 🌐 Also build full-stack web apps: shipped a **company profile & product catalogue site with an admin panel** using **Laravel + Tailwind CSS**
-- 🌱 Currently building a portfolio of end-to-end data projects. See them below as they ship!
+- 🌱 Currently building a portfolio of end-to-end data projects
 
 ### 🧰 Tech Stack
 
@@ -61,16 +61,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### 🚀 Featured Projects
-
-> 🔨 New portfolio projects are on the way. This section will be updated as each one ships.
-
-| Project | Description | Stack |
-|---|---|---|
-| _Coming soon_ | End-to-end ETL pipeline into a data warehouse | Python · SQL · PostgreSQL |
-| _Coming soon_ | BI dashboard on top of a dimensional model | SQL · BI |
-| _Coming soon_ | Machine learning app, from model to deployment | scikit-learn · Streamlit |
 
 ### 📫 Get in Touch
 
