@@ -53,7 +53,7 @@
 
 ### 📫 Get in Touch
 
-Feel free to open an issue on one of my repos or reach out via the contact info on my GitHub profile.
+<a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-William%20Luvianus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 ---
 
