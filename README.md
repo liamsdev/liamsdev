@@ -64,6 +64,7 @@
 
 ### 📫 Get in Touch
 
+<a href="https://liamsdev.github.io"><img src="https://img.shields.io/badge/Portfolio-liamsdev.github.io-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-William%20Luvianus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 ---
