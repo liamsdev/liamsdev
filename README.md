@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://liamsdev.github.io">
-    <img src="./assets/header.svg" width="100%" alt="William Luvianus · Aspiring Data Engineer · Machine Learning · Laravel" />
+    <img src="./assets/header.svg" width="100%" alt="William Luvianus · Data Engineer &amp; Full-Stack Developer" />
   </a>
 </p>
 
@@ -12,20 +12,9 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `>>> whoami`
-
-```python
-class William:
-    name     = "William Luvianus"
-    studies  = "Informatics @ Universitas Atma Jaya Yogyakarta"
-    based_in = "Yogyakarta, Indonesia"
-    focus    = ["Data Engineering", "ETL Pipelines", "Data Warehousing", "BI Dashboards"]
-    also     = ["Machine Learning", "Laravel Web Apps"]
-    status   = "Open to internships 🚀"
-
-    def motto(self):
-        return "Raw data in, clear decisions out."
-```
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="neofetch · William Luvianus · Data Engineer &amp; Full-Stack Developer · Informatics @ UAJY · Open to internships" />
+</p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
