@@ -22,6 +22,7 @@
 
 | | What | Built with |
 |:-:|---|---|
+| 🏗️ | **[E-commerce ETL → data warehouse](https://github.com/liamsdev/ecommerce-etl-data-warehouse)**: messy exports → star schema with SCD2, data-quality gates &amp; audit trail | Python · SQL · DuckDB |
 | 🌐 | **[Company website & catalogue](https://sariciptasukses.com)**: live client project with admin panel, deployed &amp; maintained by me | Laravel · Tailwind · MySQL |
 | 🎓 | **[Student learning style &amp; GPA prediction](https://github.com/liamsdev/student-learning-style-gpa-prediction)**: survey data → classification &amp; regression → Streamlit app | scikit-learn · Pandas · Streamlit |
 | 🤖 | **ML apps**: [Perceptron from scratch](https://github.com/liamsdev/iris-perceptron-from-scratch) · [Random Forest](https://github.com/liamsdev/iris-random-forest-classifier) · [Breast cancer](https://github.com/liamsdev/breast-cancer-diagnosis-ml) · [Wine XGBoost](https://github.com/liamsdev/wine-classification-xgboost) · [House prices](https://github.com/liamsdev/ames-house-price-prediction) · [Clustering](https://github.com/liamsdev/clustering-kmeans-dbscan) | Python · scikit-learn · Streamlit |
