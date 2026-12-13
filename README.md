@@ -67,7 +67,7 @@ A student at **Universitas Atma Jaya Yogyakarta**, passionate about **turning ra
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-william--luvianus-161b2e?style=for-the-badge&logo=linkedin&logoColor=7aa2ff" alt="LinkedIn" /></a>
-  <a href="https://liamsdev.github.io"><img src="https://img.shields.io/badge/Portfolio-liamsdev.github.io-161b2e?style=for-the-badge&logo=googlechrome&logoColor=7aa2ff" alt="Portfolio" /></a>
-  <a href="https://github.com/liamsdev"><img src="https://img.shields.io/badge/GitHub-liamsdev-161b2e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-william--luvianus-161b2e?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=7aa2ff" alt="LinkedIn" /></a>
+  <a href="https://liamsdev.github.io"><img src="https://img.shields.io/badge/Portfolio-liamsdev.github.io-161b2e?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=7aa2ff" alt="Portfolio" /></a>
+  <a href="https://github.com/liamsdev"><img src="https://img.shields.io/badge/GitHub-liamsdev-161b2e?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
