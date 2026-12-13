@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-label="Company website and product catalogue">
+  <defs>
+    <clipPath id="t"><rect x="16" y="16" width="176" height="168" rx="12"/></clipPath>
+    <pattern id="tdots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#ffffff" fill-opacity=".07"/></pattern>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121731"/><stop offset="1" stop-color="#171e3d"/></linearGradient>
+    <style>
+      .tb { transform-box: fill-box; transform-origin: bottom; animation: g 2.8s ease-in-out infinite alternate; }
+      @keyframes g { from { transform: scaleY(.45); } to { transform: scaleY(1); } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="198" rx="16" fill="url(#cbg)" stroke="#2a3256" stroke-width="2"/>
+  <g clip-path="url(#t)"><g transform="translate(16,16)"><rect width="176" height="168" fill="#dfe5f3"/>
+  <rect x="12" y="16" width="152" height="136" rx="7" fill="#ffffff"/>
+  <path d="M12 23 A7 7 0 0 1 19 16 H157 A7 7 0 0 1 164 23 V30 H12 Z" fill="#e8ecf6"/>
+  <circle cx="21" cy="23" r="2.2" fill="#f87171"/><circle cx="28" cy="23" r="2.2" fill="#fbbf24"/><circle cx="35" cy="23" r="2.2" fill="#4ade80"/>
+  <text x="22" y="46" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#16204a">Sari Cipta Sukses</text>
+  <rect x="122" y="40" width="10" height="3" rx="1.5" fill="#c5cde3"/><rect x="136" y="40" width="10" height="3" rx="1.5" fill="#c5cde3"/><rect x="150" y="40" width="6" height="3" rx="1.5" fill="#c5cde3"/>
+  <rect x="22" y="56" width="70" height="6" rx="3" fill="#1f2a55"/>
+  <rect x="22" y="66" width="56" height="6" rx="3" fill="#1f2a55"/>
+  <rect x="22" y="78" width="64" height="3" rx="1.5" fill="#c5cde3"/><rect x="22" y="84" width="50" height="3" rx="1.5" fill="#c5cde3"/>
+  <rect x="22" y="93" width="34" height="10" rx="5" fill="#2f4bd8"/>
+  <rect x="100" y="52" width="56" height="52" rx="6" fill="#e4e9fb"/>
+  <path d="M112 96 L124 70 L134 86 L140 78 L150 96 Z" fill="#9fb2f5"/><circle cx="141" cy="64" r="5" fill="#c3cff8"/>
+  <rect x="22" y="114" width="40" height="28" rx="4" fill="#eef1f9"/><rect x="68" y="114" width="40" height="28" rx="4" fill="#eef1f9"/><rect x="114" y="114" width="42" height="28" rx="4" fill="#eef1f9"/>
+  <rect x="28" y="120" width="16" height="10" rx="2" fill="#c3cff8"/><rect x="74" y="120" width="16" height="10" rx="2" fill="#c3cff8"/><rect x="120" y="120" width="16" height="10" rx="2" fill="#c3cff8"/></g></g>
+  <rect x="16" y="16" width="176" height="168" rx="12" fill="none" stroke="#2a3256"/>
+  <text x="212" y="48" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#eef1fa"><tspan x="212" dy="0">Company Website &amp;</tspan><tspan x="212" dy="23">Product Catalogue</tspan></text>
+  <text x="212" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7afc9"><tspan x="212" dy="0">Live client site with an admin panel</tspan><tspan x="212" dy="17">for products and content. Built,</tspan><tspan x="212" dy="17">deployed and maintained by me.</tspan></text>
+  <text x="458" y="36" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#7aa2ff">↗</text>
+  <rect x="212" y="158" width="63" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="243.5" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">Laravel</text><rect x="282" y="158" width="69" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="316.5" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">Tailwind</text><rect x="358" y="158" width="50" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="383.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">MySQL</text>
+</svg>

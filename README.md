@@ -1,71 +1,73 @@
-<p align="center">
-  <a href="https://liamsdev.github.io">
-    <img src="./assets/header.svg" width="100%" alt="William Luvianus · Data Engineer &amp; Full-Stack Developer" />
-  </a>
-</p>
+<a href="https://liamsdev.github.io">
+  <img src="./assets/hero.svg" width="100%" alt="william@liamsdev: Data Engineer & Full-Stack Developer" />
+</a>
 
-<p align="center">
-  <a href="https://liamsdev.github.io"><img src="https://img.shields.io/badge/Portfolio-liamsdev.github.io-2f4bd8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-William%20Luvianus-1a1a2e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=liamsdev&label=visitors&color=2f4bd8&style=for-the-badge" alt="Profile visitors" />
-</p>
+### 👋 Hi, I'm William!
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+A student at **Universitas Atma Jaya Yogyakarta**, passionate about **turning raw data into reliable pipelines** and **building web apps that ship**.
 
-<p align="center">
-  <img src="./assets/about.svg" width="100%" alt="neofetch · William Luvianus · Data Engineer &amp; Full-Stack Developer · Informatics @ UAJY · Open to internships" />
-</p>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### `>>> highlights`
-
-| | What | Built with |
-|:-:|---|---|
-| 🏗️ | **[E-commerce ETL → data warehouse](https://github.com/liamsdev/ecommerce-etl-data-warehouse)**: messy exports → star schema with SCD2, data-quality gates &amp; audit trail | Python · SQL · DuckDB |
-| 🌐 | **[Company website & catalogue](https://sariciptasukses.com)**: live client project with admin panel, deployed &amp; maintained by me | Laravel · Tailwind · MySQL |
-| 🎓 | **[Student learning style &amp; GPA prediction](https://github.com/liamsdev/student-learning-style-gpa-prediction)**: survey data → classification &amp; regression → Streamlit app | scikit-learn · Pandas · Streamlit |
-| 🤖 | **ML apps**: [Perceptron from scratch](https://github.com/liamsdev/iris-perceptron-from-scratch) · [Random Forest](https://github.com/liamsdev/iris-random-forest-classifier) · [Breast cancer](https://github.com/liamsdev/breast-cancer-diagnosis-ml) · [Wine XGBoost](https://github.com/liamsdev/wine-classification-xgboost) · [House prices](https://github.com/liamsdev/ames-house-price-prediction) · [Clustering](https://github.com/liamsdev/clustering-kmeans-dbscan) | Python · scikit-learn · Streamlit |
-| 🧮 | **[Printing material calculator](https://liamsdev.github.io/printing-material-calculator/)**: roll usage, best orientation &amp; waste for print orders | HTML · CSS · JS |
-| 🧭 | **[My portfolio](https://liamsdev.github.io)**: everything in one place | HTML · CSS · JS |
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### `>>> stack`
+### 🧰 Tech Stack
 
 <table>
   <tr>
-    <td align="right"><sub><b>DATA</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite&theme=light" alt="Python, PostgreSQL, MySQL, SQLite" height="40" /></td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>ML</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=sklearn&theme=light" alt="scikit-learn" height="40" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/XGBoost-1a1a2e?style=flat-square" alt="XGBoost" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+    <td align="center" width="25%">
+      <b>🗄️ Data Engineering</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite&theme=dark" height="38" alt="Python, PostgreSQL, MySQL, SQLite" /><br /><br />
+      <img src="https://img.shields.io/badge/DuckDB-161b2e?style=flat-square&logo=duckdb&logoColor=FFF000" alt="DuckDB" />
+      <img src="https://img.shields.io/badge/Pandas-161b2e?style=flat-square&logo=pandas&logoColor=7aa2ff" alt="Pandas" />
+      <img src="https://img.shields.io/badge/ETL-161b2e?style=flat-square&logo=apacheairflow&logoColor=4ade80" alt="ETL" />
     </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>WEB</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=laravel,php,tailwind,js,html,css,vite&theme=light" alt="Laravel, PHP, Tailwind, JavaScript, HTML, CSS, Vite" height="40" /></td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>TOOLS</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Git, GitHub, VS Code" height="40" /></td>
+    <td align="center" width="25%">
+      <b>🧠 Machine Learning</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" height="38" alt="Python, scikit-learn" /><br /><br />
+      <img src="https://img.shields.io/badge/XGBoost-161b2e?style=flat-square&logo=xgboost&logoColor=4ade80" alt="XGBoost" />
+      <img src="https://img.shields.io/badge/Streamlit-161b2e?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Plotly-161b2e?style=flat-square&logo=plotly&logoColor=7aa2ff" alt="Plotly" />
+    </td>
+    <td align="center" width="25%">
+      <b>💻 Web Development</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=laravel,php,tailwind,js&theme=dark" height="38" alt="Laravel, PHP, Tailwind CSS, JavaScript" /><br /><br />
+      <img src="https://img.shields.io/badge/Blade-161b2e?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Blade" />
+      <img src="https://img.shields.io/badge/Alpine.js-161b2e?style=flat-square&logo=alpinedotjs&logoColor=77C1D2" alt="Alpine.js" />
+    </td>
+    <td align="center" width="25%">
+      <b>🛠️ Tools</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" height="38" alt="Git, GitHub, GitHub Actions, VS Code" /><br /><br />
+      <img src="https://img.shields.io/badge/pytest-161b2e?style=flat-square&logo=pytest&logoColor=7aa2ff" alt="pytest" />
+      <img src="https://img.shields.io/badge/Jupyter-161b2e?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter" />
+    </td>
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### `>>> activity`
+### 🚀 Featured Projects
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=liamsdev&background=F6F4EF&border=E3E0D8&stroke=E3E0D8&ring=2F4BD8&fire=2F4BD8&currStreakNum=1A1A2E&sideNums=1A1A2E&currStreakLabel=2F4BD8&sideLabels=5F6272&dates=A2A3AD&border_radius=18" width="100%" alt="GitHub streak" />
+  <a href="https://github.com/liamsdev/ecommerce-etl-data-warehouse"><img src="./assets/projects/etl.svg" width="49%" alt="E-commerce ETL to Data Warehouse" /></a>
+  <a href="https://sariciptasukses.com"><img src="./assets/projects/company-website.svg" width="49%" alt="Company Website & Product Catalogue" /></a>
+  <a href="https://github.com/liamsdev/student-learning-style-gpa-prediction"><img src="./assets/projects/gpa-prediction.svg" width="49%" alt="Student Learning Style & GPA Prediction" /></a>
+  <a href="https://liamsdev.github.io/printing-material-calculator/"><img src="./assets/projects/printing-calculator.svg" width="49%" alt="Printing Material Calculator" /></a>
 </p>
 
+<sub>🤖 <b>ML lab series:</b>
+<a href="https://github.com/liamsdev/iris-perceptron-from-scratch">Perceptron from scratch</a> ·
+<a href="https://github.com/liamsdev/iris-random-forest-classifier">Random Forest</a> ·
+<a href="https://github.com/liamsdev/breast-cancer-diagnosis-ml">Breast cancer diagnosis</a> ·
+<a href="https://github.com/liamsdev/wine-classification-xgboost">Wine XGBoost</a> ·
+<a href="https://github.com/liamsdev/ames-house-price-prediction">House prices</a> ·
+<a href="https://github.com/liamsdev/clustering-kmeans-dbscan">Clustering</a></sub>
+
+### 📈 Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/liamsdev/liamsdev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/liamsdev/liamsdev/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/liamsdev/liamsdev/output/github-snake-dark.svg" width="100%" alt="Contribution snake eating my GitHub contribution graph" />
+</picture>
+
+---
+
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+  <a href="https://www.linkedin.com/in/william-luvianus"><img src="https://img.shields.io/badge/LinkedIn-william--luvianus-161b2e?style=for-the-badge&logo=linkedin&logoColor=7aa2ff" alt="LinkedIn" /></a>
+  <a href="https://liamsdev.github.io"><img src="https://img.shields.io/badge/Portfolio-liamsdev.github.io-161b2e?style=for-the-badge&logo=googlechrome&logoColor=7aa2ff" alt="Portfolio" /></a>
+  <a href="https://github.com/liamsdev"><img src="https://img.shields.io/badge/GitHub-liamsdev-161b2e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>

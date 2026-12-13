@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-label="E-commerce ETL to Data Warehouse">
+  <defs>
+    <clipPath id="t"><rect x="16" y="16" width="176" height="168" rx="12"/></clipPath>
+    <pattern id="tdots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#ffffff" fill-opacity=".07"/></pattern>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121731"/><stop offset="1" stop-color="#171e3d"/></linearGradient>
+    <style>
+      .tb { transform-box: fill-box; transform-origin: bottom; animation: g 2.8s ease-in-out infinite alternate; }
+      @keyframes g { from { transform: scaleY(.45); } to { transform: scaleY(1); } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="198" rx="16" fill="url(#cbg)" stroke="#2a3256" stroke-width="2"/>
+  <g clip-path="url(#t)"><g transform="translate(16,16)"><rect width="176" height="168" fill="#0f1531"/>
+  <rect width="176" height="168" fill="url(#tdots)"/>
+  <ellipse cx="34" cy="70" rx="15" ry="5.5" fill="#9db4ff"/>
+  <path d="M19 70 V96 A15 5.5 0 0 0 49 96 V70" fill="#6d8cff"/>
+  <ellipse cx="34" cy="83" rx="15" ry="5.5" fill="none" stroke="#c7d3ff" stroke-opacity=".5"/>
+  <g transform="translate(70,64)">
+    <rect width="38" height="10" rx="3" fill="#7aa2ff"/><rect y="13" width="38" height="10" rx="3" fill="#5b7cf0"/>
+    <rect y="26" width="38" height="10" rx="3" fill="#3f5fd6"/>
+  </g>
+  <text x="89" y="56" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="9" font-weight="700" fill="#9aa3c2">ETL</text>
+  <text x="89" y="116" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="8" fill="#9aa3c2">SQL</text>
+  <g class="tb"><rect x="132" y="86" width="8" height="14" rx="2" fill="#7aa2ff"/></g>
+  <g class="tb" style="animation-delay:-.7s"><rect x="143" y="76" width="8" height="24" rx="2" fill="#7aa2ff"/></g>
+  <g class="tb" style="animation-delay:-1.4s"><rect x="154" y="64" width="8" height="36" rx="2" fill="#4ade80"/></g>
+  <path d="M52 83 H66 M112 83 H126" stroke="#3a4a86" stroke-width="2" stroke-dasharray="3 3"/>
+  <circle r="3" fill="#4ade80"><animateMotion dur="1.4s" repeatCount="indefinite" path="M52 83 H66"/></circle>
+  <circle r="3" fill="#4ade80"><animateMotion dur="1.4s" begin="-.7s" repeatCount="indefinite" path="M112 83 H126"/></circle>
+  <text x="88" y="146" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="8.5" fill="#5b6694">raw → warehouse</text></g></g>
+  <rect x="16" y="16" width="176" height="168" rx="12" fill="none" stroke="#2a3256"/>
+  <text x="212" y="48" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#eef1fa"><tspan x="212" dy="0">E-commerce ETL →</tspan><tspan x="212" dy="23">Data Warehouse</tspan></text>
+  <text x="212" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7afc9"><tspan x="212" dy="0">Messy marketplace exports into a star</tspan><tspan x="212" dy="17">schema with SCD2, data-quality gates</tspan><tspan x="212" dy="17">and an audit trail.</tspan></text>
+  <text x="458" y="36" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#7aa2ff">↗</text>
+  <rect x="212" y="158" width="56" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="240.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">Python</text><rect x="275" y="158" width="37" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="293.5" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">SQL</text><rect x="319" y="158" width="56" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="347.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">DuckDB</text>
+</svg>
