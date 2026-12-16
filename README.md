@@ -1,5 +1,5 @@
 <a href="https://liamsdev.github.io">
-  <img src="./assets/hero.svg" width="100%" alt="william@liamsdev: Data Engineer & Full-Stack Developer" />
+  <img src="./assets/hero.svg" width="100%" alt="William Luvianus: Data Engineer & Full-Stack Developer" />
 </a>
 
 ### 👋 Hi, I'm William!
