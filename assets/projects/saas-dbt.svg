@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-label="SaaS Revenue Analytics ELT (dbt + DuckDB)">
+  <defs>
+    <clipPath id="t"><rect x="16" y="16" width="176" height="168" rx="12"/></clipPath>
+    <pattern id="tdots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#ffffff" fill-opacity=".07"/></pattern>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121731"/><stop offset="1" stop-color="#171e3d"/></linearGradient>
+    <style>
+      .tb { transform-box: fill-box; transform-origin: bottom; animation: g 2.6s ease-in-out infinite alternate; }
+      @keyframes g { from { transform: scaleY(.55); } to { transform: scaleY(1); } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="198" rx="16" fill="url(#cbg)" stroke="#2a3256" stroke-width="2"/>
+  <g clip-path="url(#t)"><g transform="translate(16,16)"><rect width="176" height="168" fill="#0f1531"/>
+  <rect width="176" height="168" fill="url(#tdots)"/>
+  <!-- Medallion layers: Bronze -> Silver -> Gold -->
+  <rect x="16" y="54" width="38" height="36" rx="7" fill="#2a2232" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="35" y="75" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="8.5" font-weight="700" fill="#fbbf24">RAW</text>
+  <rect x="69" y="54" width="38" height="36" rx="7" fill="#1a2447" stroke="#7aa2ff" stroke-width="1.4"/>
+  <text x="88" y="75" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="9" font-weight="700" fill="#9db4ff">dbt</text>
+  <rect x="122" y="54" width="38" height="36" rx="7" fill="#142d32" stroke="#4ade80" stroke-width="1.4"/>
+  <text x="141" y="75" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="8.5" font-weight="700" fill="#4ade80">MRR</text>
+  <path d="M55 72 H68 M108 72 H121" stroke="#3a4a86" stroke-width="2" stroke-dasharray="3 3"/>
+  <circle r="3" fill="#ff694b"><animateMotion dur="1.4s" repeatCount="indefinite" path="M55 72 H68"/></circle>
+  <circle r="3" fill="#4ade80"><animateMotion dur="1.4s" begin="-.7s" repeatCount="indefinite" path="M108 72 H121"/></circle>
+  <!-- Mini MRR waterfall bars -->
+  <g class="tb"><rect x="34" y="106" width="12" height="18" rx="2" fill="#5b7cf0"/></g>
+  <g class="tb" style="animation-delay:-.5s"><rect x="52" y="101" width="12" height="23" rx="2" fill="#7aa2ff"/></g>
+  <g class="tb" style="animation-delay:-1s"><rect x="70" y="96" width="12" height="28" rx="2" fill="#38bdf8"/></g>
+  <g class="tb" style="animation-delay:-1.5s"><rect x="88" y="103" width="12" height="21" rx="2" fill="#f59e0b"/></g>
+  <g class="tb" style="animation-delay:-2s"><rect x="106" y="95" width="12" height="29" rx="2" fill="#4ade80"/></g>
+  <g class="tb" style="animation-delay:-2.4s"><rect x="124" y="90" width="12" height="34" rx="2" fill="#4ade80"/></g>
+  <text x="88" y="38" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="8.5" font-weight="700" fill="#9aa3c2">MEDALLION ELT</text>
+  <text x="88" y="148" text-anchor="middle" font-family="'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="8.5" fill="#5b6694">bronze → silver → gold</text></g></g>
+  <rect x="16" y="16" width="176" height="168" rx="12" fill="none" stroke="#2a3256"/>
+  <text x="212" y="48" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#eef1fa"><tspan x="212" dy="0">SaaS Revenue Analytics</tspan><tspan x="212" dy="23">ELT Platform (dbt)</tspan></text>
+  <text x="212" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7afc9"><tspan x="212" dy="0">Medallion warehouse turning raw SaaS</tspan><tspan x="212" dy="17">exports into MRR waterfall, cohorts</tspan><tspan x="212" dy="17">&amp; customer health with 45 dbt tests.</tspan></text>
+  <text x="458" y="36" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#7aa2ff">↗</text>
+  <rect x="212" y="158" width="40" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="232.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">dbt</text><rect x="259" y="158" width="58" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="288.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">DuckDB</text><rect x="324" y="158" width="66" height="24" rx="12" fill="#1c2443" stroke="#34406e"/><text x="357.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1ee">Streamlit</text>
+</svg>

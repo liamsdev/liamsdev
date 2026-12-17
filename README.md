@@ -13,6 +13,7 @@ A student at **Universitas Atma Jaya Yogyakarta**, passionate about **turning ra
     <td align="center" width="25%">
       <b>🗄️ Data Engineering</b><br /><br />
       <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite&theme=dark" height="38" alt="Python, PostgreSQL, MySQL, SQLite" /><br /><br />
+      <img src="https://img.shields.io/badge/dbt-161b2e?style=flat-square&logo=dbt&logoColor=FF694B" alt="dbt" />
       <img src="https://img.shields.io/badge/DuckDB-161b2e?style=flat-square&logo=duckdb&logoColor=FFF000" alt="DuckDB" />
       <img src="https://img.shields.io/badge/Pandas-161b2e?style=flat-square&logo=pandas&logoColor=7aa2ff" alt="Pandas" />
       <img src="https://img.shields.io/badge/ETL-161b2e?style=flat-square&logo=apacheairflow&logoColor=4ade80" alt="ETL" />
@@ -43,6 +44,7 @@ A student at **Universitas Atma Jaya Yogyakarta**, passionate about **turning ra
 
 <p align="center">
   <a href="https://github.com/liamsdev/ecommerce-etl-data-warehouse"><img src="./assets/projects/etl.svg" width="49%" alt="E-commerce ETL to Data Warehouse" /></a>
+  <a href="https://github.com/liamsdev/saas-revenue-analytics-dbt"><img src="./assets/projects/saas-dbt.svg" width="49%" alt="SaaS Revenue Analytics ELT Platform (dbt + DuckDB)" /></a>
   <a href="https://sariciptasukses.com"><img src="./assets/projects/company-website.svg" width="49%" alt="Company Website & Product Catalogue" /></a>
   <a href="https://github.com/liamsdev/student-learning-style-gpa-prediction"><img src="./assets/projects/gpa-prediction.svg" width="49%" alt="Student Learning Style & GPA Prediction" /></a>
   <a href="https://liamsdev.github.io/printing-material-calculator/"><img src="./assets/projects/printing-calculator.svg" width="49%" alt="Printing Material Calculator" /></a>
